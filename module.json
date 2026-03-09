@@ -1,0 +1,8 @@
+{
+    "name": "Yookassa",
+    "version": "1.0.1",
+    "description": "Integrates a YooKassa to Flute",
+    "authors": ["igor-tv", "Flames"],
+    "providers": ["Flute\\Modules\\Yookassa\\ServiceProviders\\YookassaServiceProvider"],
+    "dependencies": {}
+} 
